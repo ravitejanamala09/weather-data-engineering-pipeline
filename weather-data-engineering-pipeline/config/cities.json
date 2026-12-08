@@ -1,0 +1,26 @@
+[
+  {
+    "city": "Kakinada",
+    "country": "India",
+    "latitude": 16.9891,
+    "longitude": 82.2475
+  },
+  {
+    "city": "Hyderabad",
+    "country": "India",
+    "latitude": 17.385,
+    "longitude": 78.4867
+  },
+  {
+    "city": "Bengaluru",
+    "country": "India",
+    "latitude": 12.9716,
+    "longitude": 77.5946
+  },
+  {
+    "city": "Chennai",
+    "country": "India",
+    "latitude": 13.0827,
+    "longitude": 80.2707
+  }
+]
